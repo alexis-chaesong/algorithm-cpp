@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Please write your code here.
+    string n;
+    cin >> n;
+    if (n=="S"){
+        cout << "Superior";
+    } else if (n=="A"){
+        cout << "Excellent";
+    } else if (n=="B"){
+        cout << "Good";
+    } else if (n=="C"){
+        cout << "Usually";
+    } else if (n=="D"){
+        cout << "Effort";
+    } else {
+        cout << "Failure";
+    }
+}
